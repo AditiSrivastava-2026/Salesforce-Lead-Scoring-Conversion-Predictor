@@ -1,0 +1,101 @@
+Lead ID,Last Name,Company ,Industry,Country,Region,Lead Source,Campaign Name,Job seniority,Company Size,Annual Revenue,Website Visits,Email Opens,Email Clicks,Webinar Attendance,Product Demo Requested,Sales Calls Completed,Lead Score,Conversion Probability %,Lead Status,Assigned Sales Representative,Opportunity Created,Converted Status,Expected Revenue,Last Activity Date,engagement score,score bucket
+L001,Lead 1,Company 1,Healthcare,India,North,Webinar,Email Blast,CEO,254,6387781,1,8,3,Yes,Yes,5,61,61,New,R. Patel,Yes,Not Converted,126981,17-05-2026,5,A
+L002,Lead 2,Company 2,SaaS,Singapore,APAC,Email,Product Launch,Director,1283,14549461,1,6,10,No,Yes,3,68,68,Qualified,S. Gupta,Yes,Not Converted,58587,09-07-2026,7,B
+L003,Lead 3,Company 3,Healthcare,UAE,Dubai,Email,Summer Campaign,Analyst,2411,42287302,4,11,5,No,Yes,5,76,76,Nurturing,P. Mehta,Yes,Converted,469231,04-06-2026,9,C
+L004,Lead 4,Company 4,SaaS,Singapore,APAC,Referral,Email Blast,Director,1342,24942424,7,2,0,Yes,No,0,11,11,Working,S. Gupta,No,Not Converted,114842,26-04-2026,10,D
+L005,Lead 5,Company 5,Retail,UK,England,Webinar,AI Summit,Director,468,15471155,23,2,9,Yes,Yes,1,69,69,Nurturing,A. Sharma,Yes,Not Converted,427075,10-06-2026,12,B
+L006,Lead 6,Company 6,Retail,UAE,Dubai,LinkedIn,Product Launch,VP Sales,2030,37772777,9,2,3,No,Yes,5,57,57,Nurturing,P. Mehta,No,Not Converted,142752,07-05-2026,20,D
+L007,Lead 7,Company 7,SaaS,UAE,Dubai,Website,AI Summit,VP Sales,3468,40124332,29,12,5,Yes,Yes,4,98,98,Nurturing,A. Sharma,Yes,Converted,206728,02-06-2026,14,C
+L008,Lead 8,Company 8,Manufacturing,Singapore,APAC,Referral,Email Blast,VP Sales,3726,317789,15,8,8,Yes,Yes,5,90,90,Qualified,S. Gupta,Yes,Converted,267451,28-06-2026,7,A
+L009,Lead 9,Company 9,BFSI,Singapore,APAC,Webinar,Product Launch,Manager,169,7607315,30,3,10,No,Yes,1,81,81,Qualified,S. Gupta,Yes,Converted,465703,11-06-2026,13,A
+L010,Lead 10,Company 10,SaaS,USA,East,LinkedIn,Email Blast,Analyst,1362,17887649,2,7,9,Yes,Yes,5,78,78,Nurturing,P. Mehta,Yes,Converted,462406,04-05-2026,8,A
+L011,Lead 11,Company 11,SaaS,UAE,Dubai,LinkedIn,Summer Campaign,Director,182,39580729,7,6,4,No,No,3,46,46,Nurturing,P. Mehta,No,Not Converted,125646,06-05-2026,16,A
+L012,Lead 12,Company 12,Manufacturing,USA,East,Webinar,AI Summit,Director,3986,14477188,1,2,10,Yes,Yes,0,45,45,New,P. Mehta,No,Not Converted,74369,08-05-2026,5,A
+L013,Lead 13,Company 13,Retail,Singapore,APAC,Email,Email Blast,Manager,453,45288729,16,7,7,No,Yes,0,61,61,New,A. Sharma,Yes,Not Converted,36778,30-05-2026,11,A
+L014,Lead 14,Company 14,BFSI,UK,England,LinkedIn,Product Launch,Manager,2056,5158994,26,3,3,Yes,Yes,4,71,71,Nurturing,N. Singh,Yes,Not Converted,428636,11-05-2026,20,A
+L015,Lead 15,Company 15,Retail,India,South,Email,Summer Campaign,VP Sales,3114,244644,2,0,1,Yes,Yes,3,30,30,Nurturing,N. Singh,No,Not Converted,144042,23-05-2026,8,A
+L016,Lead 16,Company 16,Healthcare,UK,England,Referral,Summer Campaign,CEO,4795,32096735,14,15,2,Yes,No,1,55,55,New,P. Mehta,No,Not Converted,487023,14-05-2026,7,C
+L017,Lead 17,Company 17,Retail,USA,East,Webinar,AI Summit,Analyst,4880,2767017,2,2,2,Yes,Yes,5,47,47,Working,P. Mehta,No,Not Converted,47982,28-05-2026,5,C
+L018,Lead 18,Company 18,Retail,Singapore,APAC,Referral,Email Blast,Director,604,725149,19,10,4,Yes,No,1,56,56,Qualified,N. Singh,No,Not Converted,330666,09-05-2026,10,C
+L019,Lead 19,Company 19,BFSI,India,East,Referral,AI Summit,Manager,4460,47313765,3,6,8,No,Yes,2,59,59,New,S. Gupta,No,Not Converted,325695,28-04-2026,9,C
+L020,Lead 20,Company 20,SaaS,Singapore,APAC,Referral,Product Launch,Analyst,1735,48258138,1,9,10,Yes,Yes,2,69,69,New,S. Gupta,Yes,Not Converted,111743,24-04-2026,14,C
+L021,Lead 21,Company 21,Manufacturing,UK,England,Website,Product Launch,VP Sales,2155,10943582,17,15,4,Yes,Yes,5,94,94,Nurturing,N. Singh,Yes,Converted,294239,21-04-2026,16,D
+L022,Lead 22,Company 22,Manufacturing,UAE,Dubai,Email,AI Summit,CEO,2535,24571348,18,0,1,Yes,Yes,4,51,51,New,A. Sharma,No,Not Converted,476295,05-06-2026,5,D
+L023,Lead 23,Company 23,Healthcare,USA,East,LinkedIn,AI Summit,VP Sales,3387,1763384,22,7,10,Yes,No,4,86,86,Nurturing,R. Patel,Yes,Converted,391171,08-06-2026,13,D
+L024,Lead 24,Company 24,Retail,UAE,Dubai,LinkedIn,Email Blast,Director,2510,15373674,26,7,4,Yes,Yes,3,77,77,New,R. Patel,Yes,Converted,17406,27-04-2026,20,D
+L025,Lead 25,Company 25,Healthcare,USA,West,Website,Summer Campaign,Director,1472,39062717,13,10,4,Yes,No,2,55,55,Nurturing,S. Gupta,No,Not Converted,25057,07-07-2026,14,D
+L026,Lead 26,Company 26,Manufacturing,Singapore,APAC,Email,Summer Campaign,Analyst,4420,46194202,14,11,5,No,Yes,3,76,76,Working,R. Patel,Yes,Converted,195956,26-05-2026,20,D
+L027,Lead 27,Company 27,Healthcare,India,East,Email,Product Launch,Manager,2432,37305991,22,10,9,No,Yes,5,100,99,Qualified,R. Patel,Yes,Converted,105579,28-05-2026,16,B
+L028,Lead 28,Company 28,Manufacturing,UAE,Dubai,LinkedIn,Email Blast,Analyst,4979,44036550,22,5,9,No,No,4,79,79,New,S. Gupta,Yes,Converted,248787,25-05-2026,19,B
+L029,Lead 29,Company 29,Manufacturing,UAE,Dubai,Website,AI Summit,Director,1850,13463383,22,6,8,No,Yes,5,93,93,New,R. Patel,Yes,Converted,17805,15-07-2026,6,B
+L030,Lead 30,Company 30,Retail,USA,West,LinkedIn,AI Summit,CEO,883,28631078,16,2,7,No,Yes,5,76,76,Nurturing,R. Patel,Yes,Converted,97215,22-04-2026,8,B
+L031,Lead 31,Company 31,Retail,Singapore,APAC,Email,Referral Drive,Analyst,3505,36867064,15,1,8,Yes,Yes,3,66,66,Working,N. Singh,Yes,Not Converted,475395,30-06-2026,7,B
+L032,Lead 32,Company 32,Manufacturing,UAE,Dubai,Website,Product Launch,VP Sales,2235,22638346,15,8,3,No,No,5,65,65,Working,S. Gupta,Yes,Not Converted,473203,12-05-2026,8,C
+L033,Lead 33,Company 33,SaaS,India,West,Email,Product Launch,Analyst,3826,28002136,5,4,3,No,Yes,5,57,57,Working,A. Sharma,No,Not Converted,113440,28-05-2026,5,C
+L034,Lead 34,Company 34,Manufacturing,UAE,Dubai,Email,Referral Drive,Analyst,4951,14900101,29,0,9,No,No,0,56,56,Qualified,N. Singh,No,Not Converted,120040,16-06-2026,11,C
+L035,Lead 35,Company 35,Retail,UAE,Dubai,Webinar,Referral Drive,CEO,3237,39821251,16,0,6,No,No,5,59,59,Working,P. Mehta,No,Not Converted,352602,17-07-2026,12,C
+L036,Lead 36,Company 36,Retail,India,East,LinkedIn,Email Blast,Director,2774,25542729,21,13,2,No,Yes,0,63,63,Qualified,S. Gupta,Yes,Not Converted,399269,28-05-2026,13,B
+L037,Lead 37,Company 37,SaaS,UK,England,Website,AI Summit,VP Sales,176,41797130,27,2,7,Yes,Yes,2,72,72,Working,R. Patel,Yes,Not Converted,130066,04-07-2026,8,B
+L038,Lead 38,Company 38,Manufacturing,UAE,Dubai,Webinar,Referral Drive,CEO,1351,20973468,22,3,9,Yes,No,5,80,80,Qualified,A. Sharma,Yes,Converted,308397,17-07-2026,9,B
+L039,Lead 39,Company 39,SaaS,UK,England,Webinar,Summer Campaign,Analyst,346,23400450,19,12,6,Yes,Yes,4,91,91,Working,P. Mehta,Yes,Converted,229593,27-04-2026,7,B
+L040,Lead 40,Company 40,Manufacturing,UK,England,LinkedIn,Email Blast,VP Sales,4284,43751458,3,10,0,No,No,0,23,23,Nurturing,S. Gupta,No,Not Converted,327915,13-05-2026,6,B
+L041,Lead 41,Company 41,Manufacturing,UAE,Dubai,LinkedIn,Email Blast,Analyst,3114,22675195,15,13,9,No,No,1,73,73,New,A. Sharma,Yes,Not Converted,264158,09-06-2026,5,B
+L042,Lead 42,Company 42,Healthcare,USA,East,Webinar,AI Summit,CEO,1987,48423392,16,6,5,No,No,2,53,53,Qualified,N. Singh,No,Not Converted,261155,10-05-2026,10,B
+L043,Lead 43,Company 43,Manufacturing,USA,East,Email,AI Summit,Director,4774,24864543,23,15,10,No,No,0,83,83,New,N. Singh,Yes,Converted,295179,14-05-2026,11,B
+L044,Lead 44,Company 44,BFSI,UK,England,LinkedIn,Product Launch,CEO,4399,46416092,14,10,5,No,No,2,59,59,Qualified,R. Patel,No,Not Converted,105422,23-06-2026,13,A
+L045,Lead 45,Company 45,BFSI,UAE,Dubai,Website,Referral Drive,VP Sales,2257,3154506,9,9,1,Yes,No,1,35,35,Qualified,A. Sharma,No,Not Converted,295119,13-06-2026,15,A
+L046,Lead 46,Company 46,Retail,USA,West,LinkedIn,Summer Campaign,Director,3923,7756258,21,15,1,Yes,No,3,69,69,Nurturing,A. Sharma,Yes,Not Converted,215086,19-05-2026,17,A
+L047,Lead 47,Company 47,SaaS,India,West,Webinar,Referral Drive,Analyst,1858,35169249,19,1,2,Yes,No,0,27,27,Working,N. Singh,No,Not Converted,241199,25-05-2026,19,A
+L048,Lead 48,Company 48,Manufacturing,UK,England,LinkedIn,AI Summit,VP Sales,4531,5137518,28,13,4,Yes,Yes,1,81,81,Working,R. Patel,Yes,Converted,6402,29-05-2026,20,A
+L049,Lead 49,Company 49,Retail,UAE,Dubai,LinkedIn,Product Launch,Analyst,1630,28630593,23,15,4,Yes,Yes,2,85,85,Qualified,A. Sharma,Yes,Converted,290507,22-06-2026,18,A
+L050,Lead 50,Company 50,Healthcare,USA,West,Email,Summer Campaign,Manager,2501,47058332,30,8,2,Yes,Yes,1,67,67,Qualified,N. Singh,Yes,Not Converted,499233,16-06-2026,16,A
+L051,Lead 51,Company 51,Healthcare,Singapore,APAC,Website,Summer Campaign,VP Sales,4722,39501152,18,15,7,Yes,Yes,3,94,94,Qualified,A. Sharma,Yes,Converted,405954,25-04-2026,14,A
+L052,Lead 52,Company 52,Healthcare,UK,England,Email,Summer Campaign,Manager,2860,27503776,19,1,2,No,No,2,37,37,Working,S. Gupta,No,Not Converted,173326,26-04-2026,12,A
+L053,Lead 53,Company 53,Healthcare,India,North,Email,Summer Campaign,Director,2077,21794536,28,5,5,No,No,2,63,63,Nurturing,A. Sharma,Yes,Not Converted,410037,30-05-2026,5,A
+L054,Lead 54,Company 54,Healthcare,Singapore,APAC,Webinar,Email Blast,Manager,432,13760562,27,0,10,No,No,0,57,57,Working,S. Gupta,No,Not Converted,292949,04-07-2026,8,D
+L055,Lead 55,Company 55,Manufacturing,UK,England,Webinar,Email Blast,CEO,1850,7714246,15,15,1,Yes,Yes,5,83,83,Working,N. Singh,Yes,Converted,66586,29-04-2026,9,D
+L056,Lead 56,Company 56,BFSI,USA,West,Webinar,AI Summit,Manager,1571,40323549,16,9,8,No,No,3,73,73,Nurturing,P. Mehta,Yes,Not Converted,396272,03-07-2026,7,D
+L057,Lead 57,Company 57,Healthcare,India,West,LinkedIn,Email Blast,Analyst,3977,23260875,9,13,5,No,Yes,2,70,70,Qualified,S. Gupta,Yes,Not Converted,294363,12-05-2026,6,D
+L058,Lead 58,Company 58,SaaS,UAE,Dubai,Email,Email Blast,Manager,1256,33340942,15,10,3,Yes,No,1,49,49,Nurturing,A. Sharma,No,Not Converted,71189,17-05-2026,5,D
+L059,Lead 59,Company 59,Retail,Singapore,APAC,Website,Email Blast,Director,2783,41926230,11,3,7,Yes,No,0,38,38,Working,N. Singh,No,Not Converted,345701,10-07-2026,20,D
+L060,Lead 60,Company 60,BFSI,UK,England,LinkedIn,Summer Campaign,Manager,816,42630096,28,12,5,No,Yes,4,97,97,New,A. Sharma,Yes,Converted,237615,29-06-2026,16,D
+L061,Lead 61,Company 61,Manufacturing,UK,England,LinkedIn,AI Summit,Analyst,3385,38078789,29,0,0,No,Yes,2,49,49,Qualified,R. Patel,No,Not Converted,94120,28-06-2026,18,D
+L062,Lead 62,Company 62,BFSI,India,West,Referral,Email Blast,Director,86,31322617,20,12,9,Yes,No,4,91,91,Working,S. Gupta,Yes,Converted,360263,12-05-2026,10,D
+L063,Lead 63,Company 63,Retail,USA,West,LinkedIn,Email Blast,Manager,883,16018605,3,14,5,No,No,5,71,71,Qualified,N. Singh,Yes,Not Converted,304852,05-06-2026,20,D
+L064,Lead 64,Company 64,Healthcare,Singapore,APAC,Referral,AI Summit,Analyst,2896,14797145,10,9,0,No,No,0,28,28,New,R. Patel,No,Not Converted,330525,18-06-2026,5,A
+L065,Lead 65,Company 65,Healthcare,USA,West,LinkedIn,Summer Campaign,Director,2686,27983940,21,3,10,Yes,No,3,72,72,New,R. Patel,Yes,Not Converted,110274,04-07-2026,8,A
+L066,Lead 66,Company 66,Manufacturing,Singapore,APAC,Website,Email Blast,CEO,1163,15240745,29,11,8,No,Yes,2,95,95,Nurturing,N. Singh,Yes,Converted,448413,10-05-2026,9,A
+L067,Lead 67,Company 67,Manufacturing,UK,England,Referral,Summer Campaign,VP Sales,3872,1779375,3,12,0,No,Yes,3,52,52,Qualified,P. Mehta,No,Not Converted,468593,10-05-2026,9,A
+L068,Lead 68,Company 68,Retail,UK,England,LinkedIn,Summer Campaign,CEO,2503,33159478,30,7,10,Yes,No,5,99,99,Qualified,A. Sharma,Yes,Converted,55956,20-06-2026,7,C
+L069,Lead 69,Company 69,Retail,Singapore,APAC,Email,Referral Drive,Manager,2301,2295552,5,12,7,No,No,4,70,70,Working,S. Gupta,Yes,Not Converted,118911,25-05-2026,7,C
+L070,Lead 70,Company 70,Manufacturing,UAE,Dubai,Website,Email Blast,CEO,1747,43164057,8,11,1,No,No,0,33,33,Nurturing,P. Mehta,No,Not Converted,16197,14-07-2026,6,C
+L071,Lead 71,Company 71,Healthcare,UK,England,LinkedIn,Product Launch,VP Sales,4892,290290,8,4,9,Yes,Yes,4,73,73,Working,S. Gupta,Yes,Not Converted,455052,02-07-2026,5,C
+L072,Lead 72,Company 72,Manufacturing,USA,East,Webinar,Product Launch,CEO,1437,17908512,18,8,2,Yes,Yes,1,55,55,New,A. Sharma,No,Not Converted,71457,28-05-2026,18,C
+L073,Lead 73,Company 73,Retail,Singapore,APAC,Webinar,Summer Campaign,Analyst,2480,30838713,4,2,7,No,No,4,49,49,New,A. Sharma,No,Not Converted,36890,20-05-2026,19,C
+L074,Lead 74,Company 74,Healthcare,UAE,Dubai,Website,AI Summit,Director,4805,36899577,14,3,7,No,Yes,0,51,51,Qualified,S. Gupta,No,Not Converted,204703,05-05-2026,20,C
+L075,Lead 75,Company 75,Healthcare,Singapore,APAC,Email,Email Blast,VP Sales,3399,22845315,10,14,8,No,Yes,5,97,97,New,N. Singh,Yes,Converted,214049,28-05-2026,17,C
+L076,Lead 76,Company 76,SaaS,India,North,Website,Summer Campaign,Manager,801,49679760,11,13,5,No,No,1,57,57,Nurturing,S. Gupta,No,Not Converted,430600,04-07-2026,18,B
+L077,Lead 77,Company 77,SaaS,Singapore,APAC,Webinar,Product Launch,Director,858,38883455,2,10,10,Yes,No,2,62,62,Nurturing,P. Mehta,Yes,Not Converted,116536,01-07-2026,20,B
+L078,Lead 78,Company 78,Retail,UAE,Dubai,Webinar,Product Launch,CEO,1487,18438865,8,3,5,No,Yes,2,49,49,Working,S. Gupta,No,Not Converted,488151,07-06-2026,8,B
+L079,Lead 79,Company 79,SaaS,UK,England,Email,Email Blast,Manager,2802,10663557,1,5,2,No,Yes,1,32,32,New,S. Gupta,No,Not Converted,168387,09-06-2026,7,B
+L080,Lead 80,Company 80,SaaS,Singapore,APAC,Email,Email Blast,Manager,4983,29765083,20,2,0,Yes,Yes,4,54,54,New,N. Singh,No,Not Converted,148218,23-06-2026,5,B
+L081,Lead 81,Company 81,Healthcare,Singapore,APAC,Website,AI Summit,Manager,4919,3776355,4,11,6,Yes,No,5,69,69,Nurturing,A. Sharma,Yes,Not Converted,112176,12-06-2026,8,B
+L082,Lead 82,Company 82,Retail,USA,West,LinkedIn,AI Summit,Manager,4372,47322579,25,4,4,No,No,0,45,45,New,R. Patel,No,Not Converted,267281,10-05-2026,9,B
+L083,Lead 83,Company 83,Manufacturing,UK,England,Webinar,Email Blast,Manager,2381,7829154,3,12,0,No,Yes,3,52,52,New,N. Singh,No,Not Converted,15934,09-06-2026,9,B
+L084,Lead 84,Company 84,Retail,USA,West,Webinar,Summer Campaign,Manager,2551,22884350,26,14,5,Yes,No,0,69,69,Working,R. Patel,Yes,Not Converted,179623,29-06-2026,9,A
+L085,Lead 85,Company 85,BFSI,India,North,LinkedIn,Product Launch,VP Sales,1431,40526311,17,3,8,Yes,No,2,57,57,Working,R. Patel,No,Not Converted,403571,28-04-2026,12,A
+L086,Lead 86,Company 86,BFSI,India,West,Website,Email Blast,Manager,2490,18533037,6,15,7,No,No,5,82,82,Qualified,P. Mehta,Yes,Converted,34450,05-06-2026,12,A
+L087,Lead 87,Company 87,Manufacturing,Singapore,APAC,Website,Referral Drive,Analyst,4163,25902182,3,9,7,No,Yes,0,52,52,Qualified,N. Singh,No,Not Converted,309259,11-05-2026,13,A
+L088,Lead 88,Company 88,SaaS,India,East,Website,Referral Drive,VP Sales,330,16725799,15,6,5,No,Yes,0,52,52,Nurturing,N. Singh,No,Not Converted,235383,14-05-2026,5,A
+L089,Lead 89,Company 89,Manufacturing,Singapore,APAC,Referral,Summer Campaign,Director,784,37544277,20,5,5,No,No,3,60,60,Nurturing,N. Singh,Yes,Not Converted,153974,18-06-2026,8,A
+L090,Lead 90,Company 90,Retail,Singapore,APAC,Webinar,Summer Campaign,Director,4588,25378520,28,4,5,Yes,Yes,2,71,71,Qualified,S. Gupta,Yes,Not Converted,431343,04-07-2026,9,A
+L091,Lead 91,Company 91,BFSI,Singapore,APAC,Referral,Email Blast,VP Sales,1865,9331854,3,13,8,No,Yes,2,73,73,Qualified,R. Patel,Yes,Not Converted,45456,13-06-2026,9,A
+L092,Lead 92,Company 92,BFSI,India,South,LinkedIn,Referral Drive,VP Sales,3595,3032149,17,1,10,No,Yes,4,79,79,Nurturing,N. Singh,Yes,Converted,195997,25-04-2026,7,A
+L093,Lead 93,Company 93,BFSI,USA,West,Webinar,Email Blast,Manager,2318,25727025,15,9,7,Yes,Yes,2,74,74,Nurturing,P. Mehta,Yes,Not Converted,281540,28-05-2026,5,C
+L094,Lead 94,Company 94,Manufacturing,USA,East,Webinar,Summer Campaign,Director,697,10858378,27,6,9,Yes,No,0,66,66,Nurturing,S. Gupta,Yes,Not Converted,240572,16-05-2026,19,C
+L095,Lead 95,Company 95,Retail,USA,East,Email,Referral Drive,Director,1941,26015169,27,13,1,Yes,No,2,66,66,New,A. Sharma,Yes,Not Converted,201562,22-06-2026,17,C
+L096,Lead 96,Company 96,Manufacturing,India,West,LinkedIn,Email Blast,Manager,53,5416751,11,3,10,No,Yes,1,62,62,New,A. Sharma,Yes,Not Converted,139177,23-06-2026,18,C
+L097,Lead 97,Company 97,SaaS,USA,East,Email,Referral Drive,Manager,524,7539547,18,13,1,No,Yes,2,67,67,New,N. Singh,Yes,Not Converted,317863,13-05-2026,6,C
+L098,Lead 98,Company 98,BFSI,India,West,LinkedIn,Summer Campaign,Analyst,2964,4641882,21,7,2,No,No,0,41,41,Qualified,P. Mehta,No,Not Converted,290255,17-05-2026,8,C
+L099,Lead 99,Company 99,Manufacturing,Singapore,APAC,Website,Product Launch,CEO,2834,16281686,18,0,6,No,Yes,5,71,71,Nurturing,A. Sharma,Yes,Not Converted,409488,07-05-2026,7,C
+L100,Lead 100,Company 100,Retail,UK,England,LinkedIn,Summer Campaign,Manager,312,19792597,5,1,5,No,Yes,5,57,57,Nurturing,R. Patel,No,Not Converted,27967,25-06-2026,7,C
